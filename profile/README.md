@@ -2,31 +2,33 @@
 
 # Buy. Hold. Win.
 
-**From traders, for traders.**
+**LastBuy** is a token launchpad on Solana. Every token has its own countdown and a SOL prize pool funded by trades.
 
-LastBuy is a Solana launchpad with a timed prize game for every token. The last qualifying buyer before the timer runs out can win the prize, and anyone who funds a token's migration to CPMM pool can earn a share of that pool's trading fees.
-
-[Read the full documentation](https://lastbuy.gitbook.io/)
+**[Try on devnet](https://devnet.lastbuy.trade/)** · [Docs](https://lastbuy.gitbook.io/) · [SDK](https://github.com/lastbuy-trade/lastbuy-sdk) · [Program&nbsp;ID](#solana-program-id)
 
 ## How LastBuy works
 
-**Last Buyer Wins.** A share of each trade goes to the prize pool while the game runs. The first qualifying buy starts a countdown, and each change of leader resets it. When time runs out, the leader can claim the pool.
-
-**Migration Funder Rewards.** Anyone can fund a curve's migration to a Raydium CPMM pool. Once the curve graduates and funding is in place, a keeper can complete the migration. The funder becomes the pool creator and can claim creator fees.
+**Last Buyer Wins.** The first qualifying buy starts the timer. Each time the lead changes hands, the timer resets. Hold the lead until time runs out to win the pool.
 
 **Copycat Protection.** To prevent the “vamping” seen on pump.fun, LastBuy blocks anyone from reusing the same name and ticker together for 24 hours after each launch.
 
-## Build and operate
+**Migration Funder Rewards.** Anyone can fund a token's migration to a Raydium CPMM pool. Once the pool goes live, the funder can claim its creator fees.
+
+## Developers and operators
 
 | Repository | Use it to |
 | :--- | :--- |
-| [lastbuy-sdk](https://github.com/lastbuy-trade/lastbuy-sdk) | Quote trades and build Solana transactions in Rust. |
-| [idl](https://github.com/lastbuy-trade/idl) | Reference the Anchor program interface. |
-| [keeper](https://github.com/lastbuy-trade/keeper) | Complete permissionless curve migrations and earn SOL. |
-| [funder](https://github.com/lastbuy-trade/funder) | Fund migrations and claim Raydium creator fees. |
+| [lastbuy-sdk](https://github.com/lastbuy-trade/lastbuy-sdk) | Quote trades, read accounts, and submit transactions in Rust. |
+| [idl](https://github.com/lastbuy-trade/idl) | Decode accounts, instructions, and events with the Anchor IDL. |
+| [funder](https://github.com/lastbuy-trade/funder) | Automate migration funding and claim Raydium creator fees. |
+| [keeper](https://github.com/lastbuy-trade/keeper) | Complete funded migrations to Raydium and earn SOL. |
 
-### Solana program
+## Solana program ID
 
-`Lbuyii1PVUvt9xToGuyUf6CQCDbdRRzzo8SsHuNYMkf` is the program ID on mainnet-beta, testnet, and devnet.
+`Lbuyii1PVUvt9xToGuyUf6CQCDbdRRzzo8SsHuNYMkf`
 
-[Support and integrations](mailto:support@lastbuy.trade)
+Solscan · [Mainnet Beta](https://solscan.io/account/Lbuyii1PVUvt9xToGuyUf6CQCDbdRRzzo8SsHuNYMkf) · [Devnet](https://solscan.io/account/Lbuyii1PVUvt9xToGuyUf6CQCDbdRRzzo8SsHuNYMkf?cluster=devnet) · [Testnet](https://solscan.io/account/Lbuyii1PVUvt9xToGuyUf6CQCDbdRRzzo8SsHuNYMkf?cluster=testnet)
+
+---
+
+Contact · [support@lastbuy.trade](mailto:support@lastbuy.trade)
