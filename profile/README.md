@@ -14,6 +14,8 @@ LastBuy is a Solana launchpad with a timed prize game for every token. The last 
 
 **Migration Funder Rewards.** Anyone can fund a curve's migration to a Raydium CPMM pool. Once the curve graduates and funding is in place, a keeper can complete the migration. The funder becomes the pool creator and can claim creator fees.
 
+**Copycat Protection.** To prevent the “vamping” seen on pump.fun, LastBuy blocks anyone from reusing the same name and ticker together for 24 hours after each launch.
+
 ## Build and operate
 
 | Repository | Use it to |
